@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Raleway";
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  background-color: #f0f0f0;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+      45deg,
+      rgba(13, 13, 13, 0.516),
+      rgba(0, 0, 0, 0.904)
+    ),
+    url("./../assets/background.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+form.login_form {
+  position: relative;
+  width: 400px;
+  min-height: 400px;
+  background-color: #ffffff38;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(20px);
+}
+
+form.login_form h2 {
+  text-align: center;
+  margin-top: 30px;
+  color: #0f0f0f;
+}
+
+form.login_form span.avatar {
+  color: #292929;
+  position: absolute;
+  top: 0;
+  transform: translate(-50%, -50%);
+  left: 50%;
+  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #eaeaea;
+  z-index: 2;
+}
+
+form.login_form span.avatar span.indicator {
+  display: block;
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  animation: indicator-animation 1s infinite;
+  background-color: red;
+}
+
+form.login_form label,
+form.login_form input {
+  display: block;
+  width: 100%;
+}
+
+form.login_form label {
+  margin-top: 20px;
+  color: #0f0f0f;
+  font-weight: 500;
+}
+
+form.login_form input {
+  margin-top: 3px;
+  padding: 8px;
+  outline: none;
+  color: #0f0f0f;
+  border-radius: 5px;
+  border: 1px solid #0f0f0f;
+  background-color: #eaeaea;
+}
+
+form.login_form button.create_account_button {
+  display: block;
+  width: 40%;
+  margin: 15px auto;
+  padding: 8px;
+  outline: none;
+  border: none;
+  color: #0f0f0f;
+  border-radius: 5px;
+  background-color: #eaeaea;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+form.login_form button.create_account_button:hover {
+  background-color: #eb3b3b;
+}
+@keyframes indicator-animation {
+  0% {
+    width: 0;
+    height: 0;
+    opacity: 1;
+  }
+  50% {
+    width: 50%;
+    height: 50%;
+    opacity: 0.75;
+  }
+  100% {
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+  }
+}
